@@ -20,6 +20,11 @@ citations**, and can research the **web** with clickable sources.
 | Web research with sources | Tavily, falling back to a multi-engine meta-search; URLs shown in chat and appended as a Sources section to generated documents |
 | LangGraph workflow | route -> research -> understand -> plan -> validate (retry up to 3) -> render -> respond |
 
+## Design in one minute
+- **The LLM never touches your file.** It emits a validated Edit Plan; deterministic renderers apply it to a copy, and a preservation check re-analyses the result.
+- **Every citation is verified** against the retrieved passage, with an exact locator (paragraph, slide, sheet rows, PDF page).
+- **Results are graded from the produced file**, not from the model's description of what it did.
+
 Design details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Every defect found and fixed:
 [docs/AUDIT.md](docs/AUDIT.md). Retrieval measurements: [docs/RAG_EVAL.md](docs/RAG_EVAL.md).
 
