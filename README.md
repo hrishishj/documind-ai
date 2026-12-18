@@ -1,5 +1,7 @@
 # DocuMind AI
 
+**30/30** edit and routing cases passed, with design preserved in **23/23** edits · **16/19** document questions answered correctly with valid citations · **4/4** unanswerable questions correctly refused. One run on a free-tier model; full tables and misses in [Evidence](#evidence-evaluation-performance-reliability).
+
 A session-based, multi-agent chatbot that **reads, analyses, edits and generates Word, PowerPoint and Excel
 documents while preserving their original design**, answers questions about uploaded files with **verifiable
 citations**, and can research the **web** with clickable sources.
